@@ -2,7 +2,7 @@ import QtQuick
 import org.kde.kirigami as Kirigami
 
 // Today's progress as a thin bar the width of the popup. It eases to its new
-// length; `shown` follows the animation, so a number bound to it counts along.
+// length. `shown` follows the animation, so a number bound to it counts along.
 Item {
     id: strip
 

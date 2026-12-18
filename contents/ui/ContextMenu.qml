@@ -4,8 +4,8 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 
 // Our own menu, so it uses the widget's icons and grows out of the row.
-// Put MenuEntry and MenuLine items inside (a Repeater of them works too);
-// an entry closes the menu when clicked.
+// Put MenuEntry and MenuLine items inside (a Repeater of them works too).
+// An entry closes the menu when clicked.
 QQC2.Popup {
     id: menu
 

@@ -7,7 +7,7 @@ import org.kde.plasma.components as PlasmaComponents3
 import "tasks.js" as Tasks
 
 // Bold and italic for a text field: put it inside the field. While text is
-// selected a small bar with B and I shows above it; Ctrl+B and Ctrl+I do the
+// selected a small bar with B and I shows above it. Ctrl+B and Ctrl+I do the
 // same. The field keeps showing plain text: the marks (**bold**, *italic*)
 // are put around the selection, or taken away when they are already there.
 Item {

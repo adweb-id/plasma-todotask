@@ -5,7 +5,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.plasma.components as PlasmaComponents3
 
 // Heading of a Queue group ("### SRSX" in the file), shown above the first
-// task of the group. Click folds the group; ＋ adds a task to it; ⋯ or a
+// task of the group. Click folds the group. ＋ adds a task to it. ⋯ or a
 // right-click opens rename / move / remove.
 Item {
     id: heading
@@ -40,7 +40,7 @@ Item {
     }
 
     width: parent ? parent.width : implicitWidth
-    // Tasks without a group form a section too; it has no heading
+    // Tasks without a group form a section too. It has no heading
     implicitHeight: section === "" ? 0 : line.implicitHeight + Kirigami.Units.smallSpacing * 2
     visible: section !== ""
 

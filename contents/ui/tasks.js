@@ -69,7 +69,7 @@ function dailyCopy(template, today) {
 
 // Run when the file is loaded and once a minute. Returns true if it changed anything.
 //  - a task ticked by hand in the file moves to the archive
-//  - on a new day the Today heading gets the new date; unfinished tasks stay
+//  - on a new day the Today heading gets the new date. Unfinished tasks stay
 //    (or go back to the top of the queue when carry-over is off)
 //  - on a new work day (dailyDays, getDay() numbers) yesterday's unfinished
 //    daily copies are replaced by fresh ones at the top of Today
@@ -92,7 +92,7 @@ function normalize(doc, today, carryOver, dailyDays) {
     }
     doc.today = open;
 
-    // In review stays as it is on a new day; one ticked in the file is done
+    // In review stays as it is on a new day. One ticked in the file is done
     doc.review = doc.review.filter(function (t) {
         if (t.done) {
             doneGroup(doc, doc.todayDate).items.push(t);
@@ -204,7 +204,7 @@ function renameGroup(doc, from, to) {
     });
 }
 
-// The group goes; its tasks stay, without a group
+// The group goes. Its tasks stay, without a group
 function removeGroup(doc, name) {
     var at = doc.groups.indexOf(name);
     if (at === -1) {

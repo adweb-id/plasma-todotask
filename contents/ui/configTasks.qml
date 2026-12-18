@@ -32,7 +32,7 @@ KCM.SimpleKCM {
             Layout.maximumWidth: Kirigami.Units.gridUnit * 24
         }
 
-        // Work days for the Daily tasks, Monday first; stored as Date.getDay() numbers
+        // Work days for the Daily tasks, Monday first, stored as Date.getDay() numbers
         RowLayout {
             Kirigami.FormData.label: i18n("Daily tasks on:")
             spacing: Kirigami.Units.smallSpacing

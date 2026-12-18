@@ -1,6 +1,6 @@
 import QtQuick
 
-// QML has no clipboard API; a hidden TextEdit is the usual workaround.
+// QML has no clipboard API. A hidden TextEdit is the usual workaround.
 TextEdit {
     id: helper
 

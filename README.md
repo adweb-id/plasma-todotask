@@ -17,12 +17,12 @@ the `.plasmoid` from the [latest release](https://github.com/adweb-id/plasma-tod
 ## Features
 
 - **Panel icon with a badge** showing how many tasks are left today, or `!` when the file cannot be read or written.
-- **Two lists**: Today on top, Queue below, each with its count. Click the Queue heading to fold it away; the widget remembers.
-- **Project groups** in the Queue (`### SRSX` in the file): fold each group, add to it with ＋, rename or reorder groups; a task moved to Today shows its group and goes back to it.
+- **Two lists**: Today on top, Queue below, each with its count. Click the Queue heading to fold it away. The widget remembers.
+- **Project groups** in the Queue (`### SRSX` in the file): fold each group, add to it with ＋, rename or reorder groups. A task moved to Today shows its group and goes back to it.
 - **Quick add**: Enter adds to the Queue, Shift+Enter to Today (can be swapped in the settings).
 - **Tick to finish**: the task moves to "Done today", where unticking brings it back.
 - **Carry-over**: on a new day unfinished tasks stay in Today, marked with how long they have been there ("yesterday", "5 days").
-- **Waiting**: mark tasks that are on hold; they dim, sink to the bottom and are skipped by *Pull next* and the counts.
+- **Waiting**: mark tasks that are on hold. They dim, sink to the bottom and are skipped by *Pull next* and the counts.
 - **Daily routine**: tasks in the Daily list are added to the top of Today every work day.
 - **Subtasks**, one level deep, with progress such as `1/3` on the parent.
 - **Bold and italic**: `**bold**` and `*italic*` are shown formatted. Select text while typing or editing and click **B** or *I* in the small bar above it, or press Ctrl+B / Ctrl+I, to add or remove the asterisks.
@@ -168,15 +168,15 @@ Today:
 Friday before.
 
 *Delete* asks first, under the row: "Delete this task?" with **Delete** and
-**Cancel**; it gives up after 6 seconds. Deleting a task also deletes its subtasks. Ticking a parent finishes all its
-subtasks; ticking every subtask does not finish the parent.
+**Cancel**. It gives up after 6 seconds. Deleting a task also deletes its subtasks. Ticking a parent finishes all its
+subtasks. Ticking every subtask does not finish the parent.
 
 ### Project groups
 
 The Queue can be split into groups, one per project. In the file a group is a
-`### Name` heading under `## Queue`; tasks above the first heading have no group.
+`### Name` heading under `## Queue`. Tasks above the first heading have no group.
 
-- Click a group heading to fold it; the widget remembers which are folded.
+- Click a group heading to fold it. The widget remembers which are folded.
 - ＋ on a heading puts the cursor in the input with the group shown as a chip:
   everything you add goes to that group until you press Esc or click ✕.
 - ⋯ or a right-click on a heading: Add task here, Rename, Move group up/down,
@@ -225,12 +225,12 @@ it has tasks.
 
 Right-click a task → **Mark as urgent** for work that has to be done first:
 
-- it gets a red *urgent* label and moves to the top of its list or group;
-- *Pull next* takes an urgent Queue task before the others;
+- it gets a red *urgent* label and moves to the top of its list or group,
+- *Pull next* takes an urgent Queue task before the others,
 - a task can be urgent and waiting together: it then stays at the bottom with
   both labels.
 
-Right-click → **Not urgent anymore** takes the mark away; finishing the task
+Right-click → **Not urgent anymore** takes the mark away. Finishing the task
 does too. In the file it is the `urgent` tag:
 `- [ ] fix login <!-- urgent -->`.
 
@@ -239,8 +239,8 @@ does too. In the file it is the `urgent` tag:
 Right-click a task → **Mark as waiting** for work that is on hold (waiting for a
 server, a colleague, a decision). It stays in its list but steps back:
 
-- dimmed, with a ⏸ *waiting* label, and moved below the tasks you can work on;
-- skipped by *Pull next*;
+- dimmed, with a ⏸ *waiting* label, and moved below the tasks you can work on,
+- skipped by *Pull next*,
 - not counted in the panel badge, "x left" or the progress bar
   (the header says e.g. "3 left · 1 waiting").
 
@@ -253,9 +253,9 @@ Routine work goes in the **Daily** list, at the bottom of the popup (folded by
 default). On every work day a copy of each Daily task is added to the top of
 Today, marked with 🔁, and ticked like any other task.
 
-- Right-click a task → **Repeat every work day** to make it daily; right-click a copy → **Stop repeating**.
+- Right-click a task → **Repeat every work day** to make it daily. Right-click a copy → **Stop repeating**.
 - An unfinished copy from yesterday is replaced by today's, never doubled, and never marked "yesterday".
-- Work days are Monday to Friday by default; change them in the settings.
+- Work days are Monday to Friday by default. Change them in the settings.
 
 A Daily task can hold **date variables**. They are filled in when the copy for
 the day is made, in the task, its subtasks and its notes. The task in the
@@ -308,7 +308,7 @@ Plain Markdown, readable and editable in any editor:
 - [x] Set up SSL for the client domain
 ```
 
-- Tasks are `- [ ]` / `- [x]` lines; subtasks are indented two spaces under their parent.
+- Tasks are `- [ ]` / `- [x]` lines. Subtasks are indented two spaces under their parent.
 - The `since` comment records when a task entered Today and drives the age label ("yesterday", "5 days").
 - Nothing is lost or moved away from its task: deeper indented lines, paragraphs and code blocks are kept as notes of the task or subtask above them, exactly where they were. Code blocks are never read as tasks.
 - A bullet without a box (`- text`) counts as a task and is written back as `- [ ] text`.
@@ -340,7 +340,7 @@ pages: **General** (task file and workspaces, Enter, popup width), **Tasks**
 
 | Setting | Default | Notes |
 | --- | --- | --- |
-| Workspaces | one, in `Documents/todotask/todo.md` | Each row is a name and a path. The path is a Markdown file or a folder (the file is then `todo.md` in it); pick either with the two buttons, or type it (`~/` works). Empty is the default. Files and folders are created when needed. Archive files go next to the task file; the old file is left as it is. |
+| Workspaces | one, in `Documents/todotask/todo.md` | Each row is a name and a path. The path is a Markdown file or a folder (the file is then `todo.md` in it). Pick either with the two buttons, or type it (`~/` works). Empty is the default. Files and folders are created when needed. Archive files go next to the task file. The old file is left as it is. |
 | Enter adds a task to | Queue | Shift+Enter always adds to the other list |
 | Popup width (pixels) | 380 | 300 to 800 |
 | New day: keep unfinished tasks in Today | on | Off sends them back to the Queue |
@@ -352,7 +352,7 @@ pages: **General** (task file and workspaces, Enter, popup width), **Tasks**
 
 ## How it works
 
-- `store.js` parses and writes `todo.md`; `tasks.js` holds every operation.
+- `store.js` parses and writes `todo.md`. `tasks.js` holds every operation.
 - Writes go through a temp file and `mv`, so `todo.md` is never half written.
 - The content travels to the shell as base64 in pieces, so task text can never
   be read as a command and the file size is not limited.
