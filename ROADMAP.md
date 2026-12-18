@@ -16,6 +16,7 @@ items can change. Suggestions are welcome in the
 | 0.2.2 | Bold and italic from a small bar over the selected text, or Ctrl+B / Ctrl+I. One editor open at a time |
 | 0.3.0 | Urgent mark (red label, top of its list, taken first by Pull next). Date variables in Daily tasks such as `{date}` and `{date:dd/MM/yyyy}` |
 | 0.4.0 | In review (an optional second tick for work that has to be checked). Reminders at set times. Search with Ctrl+F. Copy report for a stand-up. Age of carried-over tasks. Outside edits picked up and never overwritten. Settings on three pages. Help and FAQ |
+| 0.4.1 | New tasks go to the top of their list or group. A drag stops below the urgent and above the waiting tasks instead of jumping back |
 
 ## Planned
 

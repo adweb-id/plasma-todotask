@@ -95,6 +95,12 @@ After installing, right-click the panel, choose "Add Widgets…" and drag Todo T
 Bugs and ideas: https://github.com/adweb-id/plasma-todotask/issues
 ```
 
+## Changelog for 0.4.1
+
+- New tasks go to the top of Today, the Queue or their group instead of the end, below any urgent tasks. "Pull next" therefore takes the newest Queue task first, after the urgent ones.
+- Fix: a task dragged above an urgent one jumped back when dropped. The drag now stops where the task can stay: below the urgent tasks and above the waiting ones.
+- Dragging a Queue task past its group now stops at the edge of the group
+
 ## Changelog for 0.4.0
 
 - In review (optional): with Settings, Tasks, "Send it to In review first", a tick in Today moves a task to a new In review section until it has been checked, and a second tick finishes it. Right-click, Back to Today sends it back for more work. Shift+click on the box, or right-click, Done, skip review, finishes a task at once.
