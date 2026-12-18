@@ -124,13 +124,15 @@ function oneLine(text) {
     return String(text || "").replace(/\s*[\r\n]+\s*/g, " ").trim();
 }
 
+// A new task goes to the top of its list, or of its group. tidy() keeps the
+// urgent ones above it
 function add(doc, listName, text, today, group) {
     text = oneLine(text);
     if (!text) {
         return false;
     }
-    doc[listName].push({ text: text, done: false, since: listName === "today" ? today : "",
-                         group: group || "", notes: [], subs: [] });
+    doc[listName].unshift({ text: text, done: false, since: listName === "today" ? today : "",
+                            group: group || "", notes: [], subs: [] });
     return true;
 }
 
@@ -407,6 +409,26 @@ function activeFirst(list) {
     return list.filter(function (t) { return !t.waiting && t.urgent; })
                .concat(list.filter(function (t) { return !t.waiting && !t.urgent; }))
                .concat(list.filter(function (t) { return t.waiting; }));
+}
+
+// Where a dragged row may go: `to`, or the nearest row on the way there that
+// tidy() leaves in place. A row stays among its own kind (urgent, normal,
+// waiting) in Today and the Queue, and in its group in the Queue. In Today the
+// group is only a label. rowAt(i) gives the row at a place in the list.
+function dragTarget(listName, rowAt, from, to) {
+    if (listName !== "today" && listName !== "queue") {
+        return to;
+    }
+    function block(i) {
+        var t = rowAt(i);
+        return (t.waiting ? "waiting" : t.urgent ? "urgent" : "normal")
+            + (listName === "queue" ? ":" + (t.group || "") : "");
+    }
+    var own = block(from);
+    while (to !== from && block(to) !== own) {
+        to += to < from ? 1 : -1;
+    }
+    return to;
 }
 
 function activeCount(list) {

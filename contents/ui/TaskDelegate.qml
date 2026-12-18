@@ -388,10 +388,10 @@ Item {
                                     if (to < 0) {
                                         to = p.y < 0 ? 0 : list.count - 1;
                                     }
-                                    // In the Queue a task stays in its group (↑ ↓ and the menu move
-                                    // it elsewhere); in Today the group is only a label
-                                    const sameGroup = row.listName !== "queue" || list.model.get(to).group === row.group;
-                                    if (to !== row.index && sameGroup) {
+                                    // Stops below the urgent tasks, above the waiting ones and at the
+                                    // edge of its Queue group, so it does not jump back when dropped
+                                    to = Tasks.dragTarget(row.listName, i => list.model.get(i), row.index, to);
+                                    if (to !== row.index) {
                                         list.model.move(row.index, to, 1);
                                     }
                                 }

@@ -107,6 +107,8 @@ were found. Esc, the magnifier again or closing the popup ends the search.
 | Enter | Queue (or Today, see *Settings*) |
 | Shift+Enter | The other list |
 
+A new task goes to the top of its list, or of its group, below any urgent tasks.
+
 A small toast floating over the bottom of the list says where the task went, for 5 seconds, with
 **Undo**, and **Show** when the Queue is folded away.
 
@@ -118,7 +120,7 @@ the text, without moving anything:
 
 | Button | Does |
 | --- | --- |
-| ⋮⋮ | Drag to reorder within the list |
+| ⋮⋮ | Drag to reorder within the list. Urgent tasks stay on top, waiting ones at the bottom |
 | ↑ / ↓ | Move to Today / to the Queue |
 | ＋ | Add a subtask |
 | ⋯ | Opens the same menu as a right-click |
