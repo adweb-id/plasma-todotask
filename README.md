@@ -433,10 +433,21 @@ writable, then use *Try again* in the popup.
     store-icon.svg                        colour logo for the store listing (not part of the package)
     ROADMAP.md                            released versions and what is planned
     tools/screenshots/                    screenshot script, scenario driver and demo data
+    tools/e2e/                            end-to-end test: script, driver and start data
     docs/screenshots/                     screenshots for this README and the KDE Store
     docs/store/                           KDE Store listing text (listing.md) and logos
 
 `store.js` and `tasks.js` have no QML dependencies, so they can be tested with plain Node.js.
+
+### End-to-end test
+
+    bash tools/e2e/run.sh
+
+Runs the widget in a virtual KWin and works it with real mouse and key events:
+adding, dragging, ticking and Undo. After each step the rows on screen and the
+saved `todo.md` must both be right. It has its own home and settings, so your
+tasks are not touched. Exits with 1 when a check fails. Needs plasmawindowed,
+kwin_wayland and the QtTest QML module.
 
 ### Screenshots
 
