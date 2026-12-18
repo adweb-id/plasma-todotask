@@ -10,7 +10,7 @@ Published at https://www.opendesktop.org/p/2377548/
 | --- | --- |
 | Title | Todo Task |
 | Category | Plasma 6 Widgets |
-| License | GPLv3 (the store has no "or later" entry; the code itself is GPL-3.0-or-later, see LICENSE) |
+| License | GPLv3 (the store has no "or later" entry, the code itself is GPL-3.0-or-later, see LICENSE) |
 | Source / Homepage | https://github.com/adweb-id/plasma-todotask |
 | Tags | todo, tasks, productivity, markdown, planner, plasma6, widget, plasmoid |
 | Logo | `docs/store/logo-512.png` |
@@ -32,7 +32,7 @@ Today's tasks and a queue in your Plasma panel, carried over by themselves and k
 
 ## Description
 
-Copy everything inside the block. Every list has an empty line above it; the
+Copy everything inside the block. Every list has an empty line above it. The
 store needs that to show it as bullets instead of one run-on paragraph.
 
 ```text
@@ -44,7 +44,7 @@ EVERY DAY
 
 - Panel or system tray icon with the number of tasks left today
 - Today and Queue lists: Enter adds to the Queue, Shift+Enter to Today (can be swapped)
-- Tick a task: it is struck through and moves to "Done today"; untick to bring it back
+- Tick a task: it is struck through and moves to "Done today". Untick to bring it back
 - Unfinished tasks stay in Today on a new day, marked with how long they have been there ("yesterday", "5 days"), stronger the older they get
 - Daily routine: tasks in the Daily list are added to the top of Today every work day
 - Date variables in Daily tasks: {date}, {date-1} or {date:dd/MM/yyyy} become the date of the day, handy for a daily query or report
@@ -115,7 +115,7 @@ Bugs and ideas: https://github.com/adweb-id/plasma-todotask/issues
 
 ## Changelog for 0.2.2
 
-- Bold and italic without typing asterisks: select text while adding or editing a task and click B or I in the small bar above it, or press Ctrl+B / Ctrl+I; click again to remove the formatting
+- Bold and italic without typing asterisks: select text while adding or editing a task and click B or I in the small bar above it, or press Ctrl+B / Ctrl+I. Click again to remove the formatting
 - Only one task or subtask is edited at a time: opening another one saves the one that was open
 
 ## Changelog for 0.2.1
@@ -124,14 +124,14 @@ Bugs and ideas: https://github.com/adweb-id/plasma-todotask/issues
 
 ## Changelog for 0.2.0
 
-- Workspaces: keep separate lists (e.g. Work and Personal), each in its own file; switch from the chip in the popup header or the widget's right-click menu
+- Workspaces: keep separate lists (e.g. Work and Personal), each in its own file. Switch from the chip in the popup header or the widget's right-click menu
 - The task path can be a folder as well as a Markdown file: the file is then todo.md in that folder
-- New installs keep their tasks in Documents/todotask/todo.md; an existing Documents/todo.md stays in use
+- New installs keep their tasks in Documents/todotask/todo.md. An existing Documents/todo.md stays in use
 - Settings warn when two workspaces point at the same file, and ask before a workspace is removed (its file is always kept)
 
 ## Changelog for 0.1.2
 
-- Copy text: right-click a task or subtask to copy it to the clipboard; a task with subtasks is copied as a Markdown list
+- Copy text: right-click a task or subtask to copy it to the clipboard. A task with subtasks is copied as a Markdown list
 - Copy all: right-click the Today heading to copy the whole Today list, e.g. for a daily report
 - A short "Copied …" toast confirms it, without getting in the way of a pending Undo
 

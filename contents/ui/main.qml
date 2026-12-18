@@ -20,7 +20,7 @@ PlasmoidItem {
     property bool pathsReady: false
     readonly property string displayPath: Store.displayPath(filePath, homeFolder)
 
-    // Workspaces from the settings; without any there is one unnamed workspace on filePath
+    // Workspaces from the settings. Without any there is one unnamed workspace on filePath
     readonly property var workspaceList: {
         try {
             const list = JSON.parse(Plasmoid.configuration.workspaces || "[]");
@@ -35,7 +35,7 @@ PlasmoidItem {
         : [{ name: "", path: Store.resolvePath(Plasmoid.configuration.filePath, homeFolder, documentsFolder, defaultPath) }]
     readonly property int activeIndex: Math.max(0, workspaces.findIndex(w => w.name === Plasmoid.configuration.activeWorkspace))
     readonly property string activeName: workspaces[activeIndex].name
-    // The configured path of the active workspace; load() turns a folder into the file inside it
+    // The configured path of the active workspace. load() turns a folder into the file inside it
     readonly property string targetPath: pathsReady ? workspaces[activeIndex].path : ""
     property string openedTarget: ""
     onTargetPathChanged: openTarget()
@@ -61,7 +61,7 @@ PlasmoidItem {
     readonly property bool reviewStep: Plasmoid.configuration.reviewStep
     property int queueCount: 0
     property int dailyCount: 0
-    // todayCount and queueCount leave out waiting tasks; these count them too
+    // todayCount and queueCount leave out waiting tasks. These count them too
     property int todayTotal: 0
     // The date of the Today list (yyyy-MM-dd), for the header
     property string dayShown: ""
@@ -102,7 +102,7 @@ PlasmoidItem {
     // Undo: the file content from before the last add, tick or delete, kept for 5 seconds
     property string undoSnapshot: ""
 
-    // What the toast says about that change; noticeList is the list it went to
+    // What the toast says about that change. noticeList is the list it went to
     property string noticeText: ""
     property string noticeList: ""
 
@@ -311,7 +311,7 @@ PlasmoidItem {
         });
     }
 
-    // Runs shell commands one after another; stops at the first failure.
+    // Runs shell commands one after another. Stops at the first failure.
     function runAll(commands, done) {
         let i = 0;
         let last = "";
@@ -476,7 +476,7 @@ PlasmoidItem {
         }
     }
 
-    // A re-read or undo gives new task objects; those with the same text in the
+    // A re-read or undo gives new task objects. Those with the same text in the
     // same list keep their uid, so their rows stay put instead of re-animating.
     function adoptUids(oldDoc, newDoc) {
         if (!oldDoc) {
@@ -625,7 +625,7 @@ PlasmoidItem {
                target);
     }
 
-    // With the review step on, a tick in Today sends the task to In review;
+    // With the review step on, a tick in Today sends the task to In review.
     // `skipReview` (Shift+click, or the menu) finishes it at once
     function completeTask(index, skipReview) {
         const name = doc.today[index] ? doc.today[index].text : "";

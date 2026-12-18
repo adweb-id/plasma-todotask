@@ -10,7 +10,7 @@ KCM.SimpleKCM {
     property string cfg_newTaskTarget
     property alias cfg_popupWidth: widthSpin.value
     // The workspace rows being edited. One row is stored the old way, as
-    // cfg_filePath; two or more are stored as a JSON list in cfg_workspaces.
+    // cfg_filePath. Two or more are stored as a JSON list in cfg_workspaces.
     ListModel {
         id: wsModel
     }
@@ -100,7 +100,7 @@ KCM.SimpleKCM {
     }
 
     Kirigami.FormLayout {
-        // Where the tasks are kept. Each row is a workspace; with one row the name is not needed.
+        // Where the tasks are kept. Each row is a workspace. With one row the name is not needed.
         ColumnLayout {
             Kirigami.FormData.label: wsModel.count > 1 ? i18n("Workspaces:") : i18n("Task file:")
             Kirigami.FormData.labelAlignment: Qt.AlignTop
@@ -216,7 +216,7 @@ KCM.SimpleKCM {
         }
 
         QQC2.Label {
-            text: i18n("A path is a Markdown file, or a folder (the file is then todo.md in it). Empty means Documents/todotask/todo.md, or Documents/todo.md if that file was already there. Files and folders are created when needed; nothing is moved or deleted when you change this.")
+            text: i18n("A path is a Markdown file, or a folder (the file is then todo.md in it). Empty means Documents/todotask/todo.md, or Documents/todo.md if that file was already there. Files and folders are created when needed. Nothing is moved or deleted when you change this.")
             font: Kirigami.Theme.smallFont
             opacity: 0.7
             wrapMode: Text.Wrap

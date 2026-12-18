@@ -195,7 +195,7 @@ Item {
         }
     }
 
-    // The task itself; folds away with its group, the heading stays
+    // The task itself. Folds away with its group, the heading stays
     Item {
         id: body
         y: headingLoader.active ? headingLoader.height : 0
@@ -824,7 +824,7 @@ Item {
                         }
                     }
 
-                    // Subtasks are ticked in Today only; elsewhere a short dash
+                    // Subtasks are ticked in Today only. Elsewhere a short dash
                     // marks them, one level below the task's dot
                     TaskCheck {
                         Layout.alignment: Qt.AlignTop

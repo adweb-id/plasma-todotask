@@ -276,7 +276,7 @@ PlasmaExtras.Representation {
                         Layout.alignment: Qt.AlignTop
                         spacing: Kirigami.Units.smallSpacing
 
-                        // Which workspace is shown; click to switch to another one
+                        // Which workspace is shown. Click to switch to another one
                         QQC2.AbstractButton {
                             id: workspaceChip
 
@@ -373,8 +373,8 @@ PlasmaExtras.Representation {
                 }
             }
 
-            // Enter adds to the configured list, Shift+Enter to the other one;
-            // after ＋ on a Queue group, everything goes to that group until Esc
+            // Enter adds to the configured list, Shift+Enter to the other one.
+            // After ＋ on a Queue group, everything goes to that group until Esc
             PlasmaComponents3.TextField {
                 id: input
                 Layout.fillWidth: true
@@ -406,7 +406,7 @@ PlasmaExtras.Representation {
 
                 FormatBar {}
 
-                // Which group new tasks go to; ✕ stops
+                // Which group new tasks go to. ✕ stops
                 Rectangle {
                     id: groupChip
                     anchors.left: parent.left
@@ -448,7 +448,7 @@ PlasmaExtras.Representation {
                 }
             }
 
-            // Search: Ctrl+F or the magnifier in the footer; Esc closes it
+            // Search: Ctrl+F or the magnifier in the footer. Esc closes it
             PlasmaComponents3.TextField {
                 id: searchField
                 Layout.fillWidth: true
@@ -532,7 +532,7 @@ PlasmaExtras.Representation {
             width: scroll.availableWidth
             spacing: 0
 
-            // ---- Today; right-click copies the whole list, e.g. for a daily report
+            // ---- Today. Right-click copies the whole list, e.g. for a daily report
             SectionHeading {
                 id: todayHeading
                 Layout.topMargin: Kirigami.Units.smallSpacing
@@ -707,7 +707,7 @@ PlasmaExtras.Representation {
                 }
             }
 
-            // ---- Queue, can be folded away; the choice is remembered
+            // ---- Queue, can be folded away. The choice is remembered
             SectionHeading {
                 title: i18n("Queue")
                 count: full.widget.queueTotal
@@ -853,7 +853,7 @@ PlasmaExtras.Representation {
     Kirigami.ShadowedRectangle {
         id: toast
 
-        // A flash (e.g. "Copied …") shows over the notice for a moment; the
+        // A flash (e.g. "Copied …") shows over the notice for a moment. The
         // notice and its Undo come back if they are still pending
         readonly property bool flashing: full.widget.flashText !== ""
         readonly property bool shown: full.listing && (flashing || full.widget.noticeText !== "")

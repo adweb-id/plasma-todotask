@@ -1,7 +1,7 @@
 # Roadmap
 
 What Todo Task has shipped and what is planned next. The order of the planned
-items can change; suggestions are welcome in the
+items can change. Suggestions are welcome in the
 [issues](https://github.com/adweb-id/plasma-todotask/issues).
 
 ## Released
@@ -9,13 +9,13 @@ items can change; suggestions are welcome in the
 | Version | Highlights |
 | --- | --- |
 | 0.1.0 | Today and Queue lists with a panel badge, add / edit / delete / reorder / undo, carry-over to the next day, subtasks, bold and italic text, daily archive of finished tasks, task file stored as plain Markdown |
-| 0.1.1 | Daily routine tasks, added to Today every work day; subtasks no longer show a check box in the Queue and Daily list; drag a task to the bottom of Today |
-| 0.1.2 | Waiting status; copy a task, a subtask or the whole Today list to the clipboard; project groups in the Queue; hover button for adding a subtask; reorder subtasks and turn one into a task; reload button; choose where the task file lives |
-| 0.2.0 | Workspaces: separate lists (e.g. Work and Personal), each in its own file; the task path can be a folder; new default location `Documents/todotask/todo.md` |
+| 0.1.1 | Daily routine tasks, added to Today every work day. Subtasks no longer show a check box in the Queue and Daily list. Drag a task to the bottom of Today |
+| 0.1.2 | Waiting status. Copy a task, a subtask or the whole Today list to the clipboard. Project groups in the Queue. Hover button for adding a subtask. Reorder subtasks and turn one into a task. Reload button. Choose where the task file lives |
+| 0.2.0 | Workspaces: separate lists (e.g. Work and Personal), each in its own file. The task path can be a folder. New default location `Documents/todotask/todo.md` |
 | 0.2.1 | Switch workspace from the widget's right-click menu |
-| 0.2.2 | Bold and italic from a small bar over the selected text, or Ctrl+B / Ctrl+I; one editor open at a time |
-| 0.3.0 | Urgent mark (red label, top of its list, taken first by Pull next); date variables in Daily tasks such as `{date}` and `{date:dd/MM/yyyy}` |
-| 0.4.0 | In review (an optional second tick for work that has to be checked); reminders at set times; search with Ctrl+F; Copy report for a stand-up; age of carried-over tasks; outside edits picked up and never overwritten; settings on three pages; Help and FAQ |
+| 0.2.2 | Bold and italic from a small bar over the selected text, or Ctrl+B / Ctrl+I. One editor open at a time |
+| 0.3.0 | Urgent mark (red label, top of its list, taken first by Pull next). Date variables in Daily tasks such as `{date}` and `{date:dd/MM/yyyy}` |
+| 0.4.0 | In review (an optional second tick for work that has to be checked). Reminders at set times. Search with Ctrl+F. Copy report for a stand-up. Age of carried-over tasks. Outside edits picked up and never overwritten. Settings on three pages. Help and FAQ |
 
 ## Planned
 

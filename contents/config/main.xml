@@ -17,7 +17,7 @@
     <entry name="workspaces" type="String">
       <default>[]</default>
     </entry>
-    <!-- Name of the workspace shown; empty or unknown = the first one -->
+    <!-- Name of the workspace shown. Empty or unknown = the first one -->
     <entry name="activeWorkspace" type="String">
       <default></default>
     </entry>

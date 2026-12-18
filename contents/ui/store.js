@@ -8,8 +8,8 @@
 //   daily:     [task]   template, copied to the top of Today every work day
 //   today:     [task], queue: [task],
 //   review:    [task]   finished in Today, waiting for a check ("## In review")
-//   groups:    ["SRSX", "Livechat"]   project groups of the Queue ("### SRSX"), in order;
-//              queue tasks without a group come first
+//   groups:    ["SRSX", "Livechat"]   project groups of the Queue ("### SRSX"), in order.
+//              Queue tasks without a group come first
 //   done:      [{ date: "2026-10-06", items: [task] }],   newest first
 //   extra:     { daily: [], today: [], review: [], queue: [], done: [] }   lines between a
 //              section heading and its first task, written back in that place
@@ -20,7 +20,7 @@
 // Tags after the task text, in one comment: <!-- since:2026-10-07 daily urgent waiting group:"rw livechat" -->
 // `waiting` marks a task that is on hold (waiting for someone or something),
 // `urgent` one that has to be done first.
-// `daily` marks a copy made from the Daily template; `group` remembers the
+// `daily` marks a copy made from the Daily template. `group` remembers the
 // project of a task outside the Queue (inside it, the "###" heading says it).
 //
 // Nothing the widget does not understand is lost or moved away from its task:
@@ -56,7 +56,7 @@ function makeTask(rawText, done) {
     var urgent = false;
     var group = "";
     var text = rawText;
-    // A trailing comment made only of our tags; any other comment stays in the text
+    // A trailing comment made only of our tags. Any other comment stays in the text
     var m = TAGS.exec(rawText);
     if (m) {
         text = rawText.slice(0, m.index);
@@ -80,7 +80,7 @@ function makeTask(rawText, done) {
              group: group, notes: [], subs: [] };
 }
 
-// Width of the leading white space; a tab counts as one list level (2)
+// Width of the leading white space. A tab counts as one list level (2)
 function indentOf(line) {
     var width = 0;
     for (var i = 0; i < line.length; i++) {
@@ -143,7 +143,7 @@ function parse(text, today) {
         } else {
             target = doc.extra[section];
         }
-        // Blank lines inside a note block are kept; around tasks they are regenerated
+        // Blank lines inside a note block are kept. Around tasks they are regenerated
         if (target.length > 0) {
             for (; blanks > 0; blanks--) {
                 target.push("");
@@ -481,10 +481,10 @@ function folderCommand() {
         + "printf '%s\\n%s\\n%s' \"$HOME\" \"$d\" \"$def\"";
 }
 
-// The task file from the setting: empty = todo.md in Documents; "~/" is the
-// home folder; a file:// URL (from a file dialog) becomes a path; a path that
+// The task file from the setting: empty = todo.md in Documents. "~/" is the
+// home folder. A file:// URL (from a file dialog) becomes a path. A path that
 // is not absolute is taken inside Documents.
-// A setting may be a file or a folder; relative paths are inside Documents.
+// A setting may be a file or a folder. Relative paths are inside Documents.
 function resolvePath(setting, home, documents, defaultPath) {
     var path = String(setting || "").trim();
     if (path === "") {
@@ -521,7 +521,7 @@ function stampCommand(path) {
 }
 
 // Reads the task file. A setting that is a folder means todo.md in it: an
-// existing file is a file and an existing folder a folder; a path that is not
+// existing file is a file and an existing folder a folder. A path that is not
 // there yet is a file when its last part has an extension ("kerja.md"),
 // otherwise a folder ("~/Sync"). The first output line is the file in use,
 // the second its stamp (see STAMP), then the content.
@@ -540,8 +540,8 @@ var CHUNK = 60000; // characters of base64 per command, well under the kernel's 
 // The content travels as base64 in pieces, so there is no size limit, and it
 // lands in a temp file first: todo.md is replaced by a rename, never half written.
 // With `append` the decoded text is added to the end of `path` instead
-// (used for archive files); `header` is written first if that file is new.
-// The file must already be resolved (see readCommand); a folder is not accepted here.
+// (used for archive files). `header` is written first if that file is new.
+// The file must already be resolved (see readCommand). A folder is not accepted here.
 // With `expected` (a stamp from STAMP) the file is replaced only if it is still
 // in that state: when someone else changed it in the meantime the last command
 // fails with CONFLICT on stderr and nothing is written. When it succeeds, the
